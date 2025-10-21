@@ -1,0 +1,9 @@
+# IMPORTANT: Replace this placeholder with your sports net image
+#
+# To use your sports net image:
+# 1. Save your sports net image as: frontend/public/images/sports-net-bg.jpg
+# 2. The image should be high quality (at least 1200x800px) for best results
+# 3. The image will be used as a background with an overlay, so contrast is important
+#
+# The image you described (sports net with blurred background) will look perfect
+# with the gradient overlays applied in the login and signup pages.
